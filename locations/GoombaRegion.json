@@ -322,13 +322,13 @@
 			},
 			{
 				"name": "Tree",
-				"access_rules": ["hammer", "$bombette"],
+				"access_rules": ["$canBreakYellowBlocks"],
 				"visibility_rules": [],
 				"item_count": 1
 			},
 			{
 				"name": "Block on Ground",
-				"access_rules": ["hammer", "$bombette"],
+				"access_rules": ["$canBreakYellowBlocks"],
 				"visibility_rules": ["coin_block_setting"],
 				"chest_unopened_img": "images/chests/coin.png",
 				"chest_opened_img": "images/chests/coin_checked.png",
@@ -347,11 +347,11 @@
 		"name": "Playground",
 		"chest_unopened_img": "images/chests/generic.png",
 		"chest_opened_img": "images/chests/generic_checked.png",
-		"access_rules": ["$GoombaVillageAccess"],
+		"access_rules": ["$GoombaVillageAccess, $canBreakYellowBlocks"],
 		"sections":[
 			{
 				"name": "Right Tree",
-				"access_rules": ["$bombette", "hammer"],
+				"access_rules": ["$canBreakYellowBlocks"],
 				"visibility_rules": [],
 				"clear_as_group": false,
 				"item_count": 1
@@ -365,7 +365,7 @@
 			},
 			{
 				"name": "Multicoin Block",
-				"access_rules": [],
+				"access_rules": ["$canHitGroundedBlocks"],
 				"visibility_rules": ["multicoin_setting"],
 				"clear_as_group": false,
 				"item_count": 1
