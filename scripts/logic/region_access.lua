@@ -148,7 +148,6 @@ function FrontMtRuggedAccess()
     if hasItem("start_desert") and canClimbShortLedges() then
         return true
     end
-    -- TODO: first check if Desert Start
     if ToadTownAccess() then
         local boots = hasItem("boots")
         local from_train = (hasItem("open_mt_rugged") or bombette())
@@ -163,7 +162,6 @@ function MtRuggedAccess()
     if hasItem("start_desert") and canClimbShortLedges() then
         return true
     end
-    -- TODO: first check if Desert Start
     if ToadTownAccess() then
         local boots = hasItem("boots")
         local from_train = (hasItem("open_mt_rugged") or bombette()) and boots
