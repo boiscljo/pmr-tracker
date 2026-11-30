@@ -197,6 +197,17 @@
                 "Implemented Starting locations",
                 "Added Star Pieces for Merlow Reward tracking, and split the checks up"
             ]
+        },
+        {
+            "package_version": "1.2.32",
+            "download_url": "https://github.com/boiscljo/pmr-tracker/releases/download/1.2.32/pmr-tracker-1.2.32.zip",
+            "sha256": "2992c10381b86efd280700566fb9f18faac24827b1843eb30d5d06d38922cbf0",
+            "changelog": [
+                "Fix comments",
+                "Hammerless + Goomba Region Start logic fix",
+                "Add Starting Map Autotracking",
+                "Small Logic Fix"
+            ]
         }
     ]
 }
